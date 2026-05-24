@@ -1,27 +1,54 @@
 import './App.css'
-import { flashcards } from './data/flashcards'
+import { AppProvider, useApp } from './context/AppContext'
+import { Learn } from './pages/Learn'
+import { QuizPage } from './pages/Quiz'
+import { Retry } from './pages/Retry'
+import { StatsPage } from './pages/Stats'
+import type { AppMode } from './types'
 
-function App() {
+const MODES: { id: AppMode; label: string }[] = [
+  { id: 'learn', label: 'Learn' },
+  { id: 'retry', label: 'Retry' },
+  { id: 'quiz', label: 'Quiz' },
+  { id: 'stats', label: 'Stats' },
+]
+
+function AppContent() {
+  const { state, setMode } = useApp()
+
   return (
     <div className="app">
       <header className="app__header">
         <h1 className="app__title">German Flashcards</h1>
         <p className="app__subtitle">Learn German vocabulary with interactive cards</p>
-      </header>
-      <main className="app__card">
-        <p className="app__deck-count">
-          {flashcards.length} cards loaded
-        </p>
-        <ul className="app__deck-preview">
-          {flashcards.map((card) => (
-            <li key={card.id}>
-              <span className="app__german">{card.german}</span>
-              <span className="app__english">{card.english}</span>
-            </li>
+        <nav className="app__nav" aria-label="Main navigation">
+          {MODES.map(({ id, label }) => (
+            <button
+              key={id}
+              type="button"
+              className={`app__nav-btn ${state.mode === id ? 'app__nav-btn--active' : ''}`}
+              onClick={() => setMode(id)}
+            >
+              {label}
+            </button>
           ))}
-        </ul>
+        </nav>
+      </header>
+      <main className="app__main">
+        {state.mode === 'learn' && <Learn />}
+        {state.mode === 'retry' && <Retry />}
+        {state.mode === 'quiz' && <QuizPage />}
+        {state.mode === 'stats' && <StatsPage />}
       </main>
     </div>
+  )
+}
+
+function App() {
+  return (
+    <AppProvider>
+      <AppContent />
+    </AppProvider>
   )
 }
 

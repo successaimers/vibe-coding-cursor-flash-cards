@@ -1,0 +1,141 @@
+.quiz {
+  width: 100%;
+  max-width: 420px;
+}
+
+.quiz__type-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.quiz__type-btn {
+  padding: 0.6rem;
+  border: 1px solid #e8eaf0;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #5c5c7a;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quiz__type-btn--active {
+  background: #4f5dff;
+  border-color: #4f5dff;
+  color: #ffffff;
+}
+
+.quiz__counter {
+  font-size: 0.85rem;
+  color: #7a7a9a;
+  margin-bottom: 1rem;
+}
+
+.quiz__prompt {
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 4px 20px rgba(26, 26, 46, 0.08);
+}
+
+.quiz__label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7a7a9a;
+  margin-bottom: 0.5rem;
+}
+
+.quiz__german {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.quiz__options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.quiz__option {
+  padding: 0.85rem 1rem;
+  border: 1px solid #e8eaf0;
+  border-radius: 10px;
+  background: #ffffff;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.quiz__option:hover:not(:disabled) {
+  border-color: #4f5dff;
+  background: #f5f6ff;
+}
+
+.quiz__option--correct {
+  border-color: #1a7f4b;
+  background: #e6f7ed;
+}
+
+.quiz__option:disabled {
+  cursor: default;
+}
+
+.quiz__fill {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.quiz__input {
+  padding: 0.85rem 1rem;
+  border: 1px solid #e8eaf0;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.quiz__input:focus {
+  outline: 2px solid #4f5dff;
+  outline-offset: 2px;
+}
+
+.quiz__submit {
+  padding: 0.85rem;
+  border: none;
+  border-radius: 10px;
+  background: #4f5dff;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.quiz__submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.quiz__feedback {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.quiz__feedback--correct {
+  background: #e6f7ed;
+  color: #1a7f4b;
+}
+
+.quiz__feedback--incorrect {
+  background: #fdecea;
+  color: #c0392b;
+}

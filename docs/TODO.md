@@ -33,121 +33,121 @@
 
 ---
 
-## ✅ 3. Basic Flashcard UI (No Logic)
+## ✅ 3. Basic Flashcard UI (No Logic) — **DONE**
 
 ### Tasks
 
-- Create `Flashcard` component
-- Display German word (front side)
+- [x] Create `Flashcard` component
+- [x] Display German word (front side)
 
 ### Acceptance Criteria
 
-- Card renders on screen
-- German word is visible
-- UI looks clean and centered
+- [x] Card renders on screen
+- [x] German word is visible
+- [x] UI looks clean and centered
 
 ---
 
-## ✅ 4. Card Flip Functionality
+## ✅ 4. Card Flip Functionality — **DONE**
 
 ### Tasks
 
-- Add flip state (`isFlipped`)
-- Show English translation on flip
-- Add CSS animation
+- [x] Add flip state (`isFlipped`)
+- [x] Show English translation on flip
+- [x] Add CSS animation
 
 ### Acceptance Criteria
 
-- Clicking card flips it
-- Back shows English word
-- Flip animation is smooth
+- [x] Clicking card flips it
+- [x] Back shows English word
+- [x] Flip animation is smooth
 
 ---
 
-## ✅ 5. Navigation Between Cards
+## ✅ 5. Navigation Between Cards — **DONE**
 
 ### Tasks
 
-- Track current card index
-- Add "Next" functionality
+- [x] Track current card index
+- [x] Add "Next" functionality
 
 ### Acceptance Criteria
 
-- User can move to next card
-- Cards loop or stop at end
-- No crashes when navigating
+- [x] User can move to next card
+- [x] Cards loop or stop at end
+- [x] No crashes when navigating
 
 ---
 
-## ✅ 6. Correct / Incorrect Buttons
+## ✅ 6. Correct / Incorrect Buttons — **DONE**
 
 ### Tasks
 
-- Add two buttons:
+- [x] Add two buttons:
   - ✅ Correct
   - ❌ Incorrect
-- Capture user choice
+- [x] Capture user choice
 
 ### Acceptance Criteria
 
-- Buttons appear after flip
-- Clicking button moves to next card
-- Action is logged (console or state)
+- [x] Buttons appear after flip
+- [x] Clicking button moves to next card
+- [x] Action is logged (console or state)
 
 ---
 
-## ✅ 7. State Management (useReducer)
+## ✅ 7. State Management (useReducer) — **DONE**
 
 ### Tasks
 
-- Create global state (Context + Reducer)
-- Store:
+- [x] Create global state (Context + Reducer)
+- [x] Store:
   - current index
   - progress tracking
 
 ### Acceptance Criteria
 
-- State updates correctly
-- No prop drilling
-- Actions work (MARK_CORRECT / INCORRECT)
+- [x] State updates correctly
+- [x] No prop drilling
+- [x] Actions work (MARK_CORRECT / INCORRECT)
 
 ---
 
-## ✅ 8. LocalStorage Integration
+## ✅ 8. LocalStorage Integration — **DONE**
 
 ### Tasks
 
-- Save progress to LocalStorage
-- Load progress on app start
+- [x] Save progress to LocalStorage
+- [x] Load progress on app start
 
 ### Acceptance Criteria
 
-- Progress persists after refresh
-- Data structure matches spec
-- No data loss
+- [x] Progress persists after refresh
+- [x] Data structure matches spec
+- [x] No data loss
 
 ---
 
-## ✅ 9. Retry Mode (Incorrect Cards)
+## ✅ 9. Retry Mode (Incorrect Cards) — **DONE**
 
 ### Tasks
 
-- Filter cards with incorrect answers
-- Create Retry page/mode
+- [x] Filter cards with incorrect answers
+- [x] Create Retry page/mode
 
 ### Acceptance Criteria
 
-- Only incorrect cards shown
-- Cards update as user improves
-- Empty state handled (no गलत cards)
+- [x] Only incorrect cards shown
+- [x] Cards update as user improves
+- [x] Empty state handled (no incorrect cards)
 
 ---
 
-## ✅ 10. Statistics Page
+## ✅ 10. Statistics Page — **DONE**
 
 ### Tasks
 
-- Calculate:
+- [x] Calculate:
   - Total attempted
   - Correct
   - Incorrect
@@ -155,86 +155,85 @@
 
 ### Acceptance Criteria
 
-- Stats display correctly
-- Values update in real-time
-- Accuracy calculation is correct
+- [x] Stats display correctly
+- [x] Values update in real-time
+- [x] Accuracy calculation is correct
 
 ---
 
-## ✅ 11. Quiz Mode – Multiple Choice
+## ✅ 11. Quiz Mode – Multiple Choice — **DONE**
 
 ### Tasks
 
-- Show German word
-- Generate 4 options (1 correct + 3 random)
-- Handle answer selection
+- [x] Show German word
+- [x] Generate 4 options (1 correct + 3 random)
+- [x] Handle answer selection
 
 ### Acceptance Criteria
 
-- Exactly 4 options shown
-- Only one correct answer
-- Feedback on selection (correct/incorrect)
+- [x] Exactly 4 options shown
+- [x] Only one correct answer
+- [x] Feedback on selection (correct/incorrect)
 
 ---
 
-## ✅ 12. Quiz Mode – Fill in the Blank
+## ✅ 12. Quiz Mode – Fill in the Blank — **DONE**
 
 ### Tasks
 
-- Input field for answer
-- Validate answer
+- [x] Input field for answer
+- [x] Validate answer
 
 ### Acceptance Criteria
 
-- Case-insensitive matching works
-- Trims whitespace
-- Accepts correct variations (basic flexibility)
+- [x] Case-insensitive matching works
+- [x] Trims whitespace
+- [x] Accepts correct variations (basic flexibility)
 
 ---
 
-## ✅ 13. Mode Switching (Learn / Retry / Quiz)
+## ✅ 13. Mode Switching (Learn / Retry / Quiz) — **DONE**
 
 ### Tasks
 
-- Add navigation or tabs
-- Switch between modes
+- [x] Add navigation or tabs
+- [x] Switch between modes
 
 ### Acceptance Criteria
 
-- User can switch modes easily
-- State resets appropriately
-- No conflicts between modes
+- [x] User can switch modes easily
+- [x] State resets appropriately
+- [x] No conflicts between modes
 
 ---
 
-## ✅ 14. UI Polish & Animations
+## ✅ 14. UI Polish & Animations — **DONE**
 
 ### Tasks
 
-- Improve styling
-- Add transitions
-- Better button states
+- [x] Improve styling
+- [x] Add transitions
+- [x] Better button states
 
 ### Acceptance Criteria
 
-- Smooth UX
-- Responsive design (mobile works)
-- Visual feedback on actions
+- [x] Smooth UX
+- [x] Responsive design (mobile works)
+- [x] Visual feedback on actions
 
 ---
 
-## ✅ 15. Edge Cases & Stability
+## ✅ 15. Edge Cases & Stability — **DONE**
 
 ### Tasks
 
-- Handle:
+- [x] Handle:
   - No cards
   - All cards correct
   - Empty retry list
 
 ### Acceptance Criteria
 
-- App never crashes
-- Clear messages shown to user
-- Navigation remains stable
-
+- [x] App never crashes
+- [x] Clear messages shown to user
+- [x] Navigation remains stable

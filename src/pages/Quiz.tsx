@@ -1,3 +1,1 @@
-export function QuizPage() {
-  return null
-}
+export { Quiz as QuizPage } from '../components/Quiz'

@@ -3,13 +3,14 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 1.5rem;
+  padding: 1.5rem 1rem 2.5rem;
 }
 
 .app__header {
   text-align: center;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 480px;
 }
 
 .app__title {
@@ -22,51 +23,108 @@
 .app__subtitle {
   font-size: 1rem;
   color: #5c5c7a;
+  margin-bottom: 1.25rem;
 }
 
-.app__card {
+.app__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.app__nav-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e8eaf0;
+  border-radius: 999px;
   background: #ffffff;
-  border-radius: 12px;
-  padding: 2rem 2.5rem;
-  box-shadow: 0 4px 24px rgba(26, 26, 46, 0.08);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #5c5c7a;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.app__nav-btn:hover {
+  border-color: #4f5dff;
+  color: #4f5dff;
+}
+
+.app__nav-btn--active {
+  background: #4f5dff;
+  border-color: #4f5dff;
+  color: #ffffff;
+}
+
+.app__main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 480px;
+  flex: 1;
+}
+
+.page-empty {
   text-align: center;
-  max-width: 420px;
+  padding: 2rem 1rem;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e8eaf0;
+  box-shadow: 0 4px 20px rgba(26, 26, 46, 0.06);
   width: 100%;
 }
 
-.app__deck-count {
+.page-empty__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.5rem;
+}
+
+.page-empty__text {
   color: #5c5c7a;
   font-size: 0.95rem;
-  margin-bottom: 1.25rem;
-  font-weight: 600;
+  line-height: 1.5;
 }
 
-.app__deck-preview {
-  list-style: none;
-  text-align: left;
-  max-height: 320px;
-  overflow-y: auto;
-}
-
-.app__deck-preview li {
+.stats-page {
+  width: 100%;
   display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.5rem 0;
-  border-bottom: 1px solid #e8eaf0;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.stats-page__reset {
+  padding: 0.65rem 1.25rem;
+  border: 1px solid #e8eaf0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #c0392b;
   font-size: 0.9rem;
-}
-
-.app__deck-preview li:last-child {
-  border-bottom: none;
-}
-
-.app__german {
   font-weight: 600;
-  color: #1a1a2e;
+  cursor: pointer;
+  transition: background 0.15s ease;
 }
 
-.app__english {
-  color: #5c5c7a;
-  text-align: right;
+.stats-page__reset:hover {
+  background: #fdecea;
+}
+
+@media (max-width: 480px) {
+  .app__title {
+    font-size: 1.5rem;
+  }
+
+  .flashcard__word,
+  .quiz__german {
+    font-size: 1.65rem;
+  }
+
+  .app__nav-btn {
+    padding: 0.45rem 0.75rem;
+    font-size: 0.8rem;
+  }
 }

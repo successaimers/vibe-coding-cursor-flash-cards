@@ -1,13 +1,11 @@
-export type Flashcard = {
-  id: string
-  german: string
-  english: string
-}
+import type { Flashcard } from '../types'
+
+export type { Flashcard }
 
 export const flashcards: Flashcard[] = [
   { id: '1', german: 'Hallo', english: 'Hello' },
   { id: '2', german: 'Danke', english: 'Thank you' },
-  { id: '3', german: 'Bitte', english: 'Please / You\'re welcome' },
+  { id: '3', german: 'Bitte', english: "Please / You're welcome" },
   { id: '4', german: 'Ja', english: 'Yes' },
   { id: '5', german: 'Nein', english: 'No' },
   { id: '6', german: 'Guten Morgen', english: 'Good morning' },
